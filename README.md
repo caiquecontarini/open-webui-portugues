@@ -1,7 +1,7 @@
 # 🚀 Open WebUI: Guia Definitivo em Português
 > **Transforme seu computador em uma central de Inteligência Artificial poderosa, privada e totalmente offline.**
 
-![Open WebUI Banner](https://raw.githubusercontent.com/open-webui/open-webui/main/banner.png)
+![Open WebUI Banner](./banner.png)
 
 ## 🧠 O que é o Open WebUI?
 O **Open WebUI** (antigamente Ollama WebUI) é uma interface gráfica avançada, estilo ChatGPT, mas que roda inteiramente no seu hardware. Ele permite que você gerencie e converse com modelos de linguagem (LLMs) como Llama 3, Mistral, e modelos da OpenAI, tudo em um só lugar.
